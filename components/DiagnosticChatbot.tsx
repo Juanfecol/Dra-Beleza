@@ -423,7 +423,7 @@ export const DiagnosticChatbot: React.FC = () => {
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   // Avatar profile of Dra. Giselle
-  const doctorAvatar = "https://dra-beleza-pt.b-cdn.net/583095445_18158559397400259_1522235341548302603_n.jpg";
+  const doctorAvatar = "/media/retrato-dra-beleza.jpg";
 
   // Initialize chat messages when chatbot is opened for the first time
   useEffect(() => {
