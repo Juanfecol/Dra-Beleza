@@ -4,7 +4,7 @@ import { CONTACT_INFO } from '../constants';
 import { trackEvent } from '../src/services/pixelService';
 import { motion, AnimatePresence } from 'motion/react';
 
-const doctorAvatar = "https://dra-beleza-pt.b-cdn.net/583095445_18158559397400259_1522235341548302603_n.jpg";
+const doctorAvatar = "/media/retrato-dra-beleza.jpg";
 
 export const FloatingActions: React.FC = () => {
   const [showLabels, setShowLabels] = useState(false);
