@@ -118,12 +118,12 @@ export const CONTENT = {
           id: 'consultoria',
           title: 'Consultoria e Acompanhamento',
           icon: HeartHandshake,
-          image: 'https://dra-beleza-pt.b-cdn.net/IMG_5533-Editar.jpg',
+          image: '/media/contacto-dra-beleza.jpg',
           items: [
-            { title: 'Consulta Estética e avaliação da pele (1ª Online Gratuita)', image: 'https://dra-beleza-pt.b-cdn.net/583095445_18158559397400259_1522235341548302603_n.jpg' },
+            { title: 'Consulta Estética e avaliação da pele (1ª Online Gratuita)', image: '/media/retrato-dra-beleza.jpg' },
             { title: 'Prescrição de rotina de Skincare', image: 'https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=800' },
             { title: 'Elaboração de protocolo regenerativo personalizado', image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800' },
-            { title: 'Acompanhamento pós-tratamento', image: 'https://dra-beleza-pt.b-cdn.net/IMG_5533-Editar.jpg' }
+            { title: 'Acompanhamento pós-tratamento', image: '/media/contacto-dra-beleza.jpg' }
           ]
         }
       ],
@@ -401,12 +401,12 @@ export const CONTENT = {
           id: 'consultoria',
           title: 'Consultancy and Follow-up',
           icon: HeartHandshake,
-          image: 'https://dra-beleza-pt.b-cdn.net/IMG_5533-Editar.jpg',
+          image: '/media/contacto-dra-beleza.jpg',
           items: [
-            { title: 'Aesthetic Consultation and Skin Evaluation (1st Online Free)', image: 'https://dra-beleza-pt.b-cdn.net/583095445_18158559397400259_1522235341548302603_n.jpg' },
+            { title: 'Aesthetic Consultation and Skin Evaluation (1st Online Free)', image: '/media/retrato-dra-beleza.jpg' },
             { title: 'Skincare Routine Prescription', image: 'https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=800' },
             { title: 'Development of Personalized Regenerative Protocol', image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800' },
-            { title: 'Post-treatment Follow-up', image: 'https://dra-beleza-pt.b-cdn.net/IMG_5533-Editar.jpg' }
+            { title: 'Post-treatment Follow-up', image: '/media/contacto-dra-beleza.jpg' }
           ]
         }
       ],
